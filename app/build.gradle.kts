@@ -30,8 +30,8 @@ android {
         applicationId = "com.msaitodev.sme.ma.workpro"
         minSdk = 24
         targetSdk = 36
-        versionCode = 8
-        versionName = "1.2.1"
+        versionCode = 9
+        versionName = "1.3.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -79,7 +79,7 @@ android {
 dependencies {
     // 全てのコアライブラリを Maven 形式で参照
     implementation("com.msaitodev.core:core-common:1.1.0")
-    implementation("com.msaitodev.core:core-ads:1.1.0")
+    implementation("com.msaitodev.core:core-ads:1.2.0")
     implementation("com.msaitodev.core:core-notifications:1.1.0")
     implementation("com.msaitodev.core:core-navigation:1.0.1")
     implementation("com.msaitodev.core:core-cloud-sync:1.2.0")
@@ -93,7 +93,7 @@ dependencies {
     implementation("com.msaitodev.quiz:quiz-feature-result:1.1.0")
     implementation("com.msaitodev.feature:feature-billing:1.1.0")
     implementation("com.msaitodev.feature:feature-settings:1.1.0")
-    implementation("com.msaitodev.quiz:quiz-feature-main:1.2.0")
+    implementation("com.msaitodev.quiz:quiz-feature-main:1.3.0")
     implementation("com.msaitodev.quiz:quiz-feature-analysis:1.1.0")
 
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.0.4")
